@@ -53,18 +53,27 @@ A clean and interactive finance dashboard built using React and Tailwind CSS. Th
 
 ## 📂 Project Structure
 
-src/
-├── components/
-│     ├── Dashboard.jsx
-│     ├── Transactions.jsx
-│     ├── Insights.jsx
-│     ├── RoleSwitcher.jsx
-│     ├── SummaryCards.jsx
-│     ├── Charts.jsx
-├── data/
-│     └── mockData.js
-├── App.jsx
-├── main.jsx
+```
+finance-dashboard/
+├── src/
+│   ├── components/
+│   │   ├── Dashboard.jsx
+│   │   ├── Transactions.jsx
+│   │   ├── Insights.jsx
+│   │   ├── RoleSwitcher.jsx
+│   │   ├── SummaryCards.jsx
+│   │   └── Charts.jsx
+│   ├── data/
+│   │   └── mockData.js
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+├── index.html
+├── package.json
+├── tailwind.config.js
+└── postcss.config.js
+```
+
 
 ---
 
