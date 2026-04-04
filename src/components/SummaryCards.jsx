@@ -17,9 +17,15 @@ export default function SummaryCards({ data }) {
 
 function Card({ title, value, color }) {
   return (
-    <div className={`p-5 rounded-xl shadow text-white ${color} hover:shadow-lg transition`}>
-      <h2 className="text-sm">{title}</h2>
-      <p className="text-2xl font-bold">₹ {value}</p>
+    <div
+      className={`
+        p-5 rounded-xl shadow hover:shadow-lg transition
+        bg-white dark:bg-gray-800
+        text-black dark:text-white border-l-4 ${color}
+      `}
+    >
+      <h2 className="text-sm opacity-70">{title}</h2>
+      <p className="text-2xl font-bold mt-1">₹ {value}</p>
     </div>
   );
 }

@@ -29,8 +29,7 @@ export default function App() {
   }, [data]);
 
   return (
-    <div className={dark ? "dark bg-gray-900 text-white min-h-screen p-4" : "bg-gray-100 min-h-screen p-4"}>
-      
+    <div className={`${dark ? "dark" : ""} min-h-screen bg-gray-100 dark:bg-gray-900 text-black dark:text-white p-4`}>
       <div className="flex justify-between items-center mb-4">
         <h1 className="text-2xl font-bold">Finance Dashboard</h1>
 

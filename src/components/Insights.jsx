@@ -7,14 +7,23 @@ export default function Insights({ data }) {
   );
 
   return (
-    <div className="bg-white p-4 rounded shadow">
-      <h2 className="text-lg font-bold mb-2">Insights</h2>
+    <div className="bg-white dark:bg-gray-800 text-black dark:text-white 
+                    p-6 rounded-2xl shadow-md hover:shadow-xl transition">
+
+      <h2 className="text-lg font-bold mb-3">Insights</h2>
 
       {highest ? (
-        <p>Highest spending: {highest.category} (₹{highest.amount})</p>
+        <p className="text-gray-700 dark:text-gray-300">
+          Highest spending: 
+          <span className="font-semibold text-black dark:text-white">
+            {" "} {highest.category}
+          </span>
+          {" "} (₹{highest.amount})
+        </p>
       ) : (
-        <p>No data available</p>
+        <p className="text-gray-400">No data available</p>
       )}
+
     </div>
   );
 }
